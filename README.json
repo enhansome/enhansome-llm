@@ -21,7 +21,7 @@
                 "open_issues": 45,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92059,
+                "stars": 92054,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -49,7 +49,7 @@
                 "open_issues": 262,
                 "owner": "chenfei-wu",
                 "repo": "TaskMatrix",
-                "stars": 33873,
+                "stars": 33874,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -116,7 +116,7 @@
                 "open_issues": 27,
                 "owner": "Stability-AI",
                 "repo": "StableLM",
-                "stars": 15645,
+                "stars": 15646,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -140,11 +140,11 @@
                 "id": 614765452,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T07:49:15Z",
-                "open_issues": 828,
+                "last_commit": "2026-12-02T14:25:26Z",
+                "open_issues": 823,
                 "owner": "Significant-Gravitas",
                 "repo": "AutoGPT",
-                "stars": 188239,
+                "stars": 188251,
                 "topics": [
                   "agentic-ai",
                   "agents",
@@ -177,7 +177,7 @@
                 "open_issues": 45,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92059,
+                "stars": 92054,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -195,10 +195,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:43:44Z",
-                "open_issues": 1048,
+                "open_issues": 1049,
                 "owner": "mem0ai",
                 "repo": "mem0",
-                "stars": 69821,
+                "stars": 69931,
                 "topics": [
                   "agentic-memory",
                   "agentic-memory-system",
@@ -230,11 +230,11 @@
                 "id": 560704231,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T02:38:50Z",
-                "open_issues": 1633,
+                "last_commit": "2026-12-01T23:23:17Z",
+                "open_issues": 1664,
                 "owner": "run-llama",
                 "repo": "llama_index",
-                "stars": 53087,
+                "stars": 53109,
                 "topics": [
                   "agents",
                   "application",
@@ -291,7 +291,7 @@
                 "open_issues": 357,
                 "owner": "openai",
                 "repo": "evals",
-                "stars": 19822,
+                "stars": 19826,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -333,7 +333,7 @@
                 "open_issues": 332,
                 "owner": "cocktailpeanut",
                 "repo": "dalai",
-                "stars": 12854,
+                "stars": 12855,
                 "topics": [
                   "ai",
                   "llama",
@@ -358,7 +358,7 @@
                 "open_issues": 5,
                 "owner": "databrickslabs",
                 "repo": "dolly",
-                "stars": 10803,
+                "stars": 10804,
                 "topics": [
                   "chatbot",
                   "databricks",
@@ -384,7 +384,7 @@
                 "open_issues": 348,
                 "owner": "google-deepmind",
                 "repo": "gemma",
-                "stars": 5888,
+                "stars": 5893,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -405,7 +405,7 @@
                 "open_issues": 102,
                 "owner": "CarperAI",
                 "repo": "trlx",
-                "stars": 4755,
+                "stars": 4756,
                 "topics": [
                   "machine-learning",
                   "pytorch",
@@ -430,7 +430,7 @@
                 "open_issues": 30,
                 "owner": "EleutherAI",
                 "repo": "pythia",
-                "stars": 3011,
+                "stars": 3014,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -466,7 +466,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:50:24.990Z",
+    "last_updated": "2026-12-02T14:32:39.284Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome series for Large Language Model(LLM)s",
