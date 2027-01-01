@@ -18,10 +18,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2025-06-27T08:35:54Z",
-                "open_issues": 45,
+                "open_issues": 50,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92054,
+                "stars": 92111,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -46,10 +46,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2024-01-06T02:41:20Z",
-                "open_issues": 262,
+                "open_issues": 263,
                 "owner": "chenfei-wu",
                 "repo": "TaskMatrix",
-                "stars": 33874,
+                "stars": 33835,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -70,7 +70,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4481,
+                "stars": 4478,
                 "topics": [
                   "agi",
                   "gpt",
@@ -116,7 +116,7 @@
                 "open_issues": 27,
                 "owner": "Stability-AI",
                 "repo": "StableLM",
-                "stars": 15646,
+                "stars": 15633,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -135,28 +135,37 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+                "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
                 "homepage": "https://agpt.co",
                 "id": 614765452,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T14:25:26Z",
-                "open_issues": 823,
+                "last_commit": "2027-01-01T22:50:16Z",
+                "open_issues": 788,
                 "owner": "Significant-Gravitas",
                 "repo": "AutoGPT",
-                "stars": 188251,
+                "stars": 188876,
                 "topics": [
                   "agentic-ai",
+                  "agentic-workflow",
                   "agents",
                   "ai",
+                  "ai-agent-builder",
+                  "ai-agents",
                   "artificial-intelligence",
+                  "automation",
                   "autonomous-agents",
                   "claude",
                   "gpt",
-                  "llama-api",
                   "llm",
+                  "mcp",
+                  "mcp-client",
+                  "n8n-alternative",
+                  "no-code",
                   "openai",
-                  "python"
+                  "python",
+                  "self-hosted",
+                  "workflow-automation"
                 ]
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -174,10 +183,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2025-06-27T08:35:54Z",
-                "open_issues": 45,
+                "open_issues": 50,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92054,
+                "stars": 92111,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -194,11 +203,11 @@
                 "id": 656099147,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:43:44Z",
-                "open_issues": 1049,
+                "last_commit": "2027-01-01T09:46:47Z",
+                "open_issues": 1347,
                 "owner": "mem0ai",
                 "repo": "mem0",
-                "stars": 69931,
+                "stars": 71278,
                 "topics": [
                   "agentic-memory",
                   "agentic-memory-system",
@@ -230,11 +239,11 @@
                 "id": 560704231,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T23:23:17Z",
-                "open_issues": 1664,
+                "last_commit": "2027-01-01T22:16:34Z",
+                "open_issues": 1981,
                 "owner": "run-llama",
                 "repo": "llama_index",
-                "stars": 53109,
+                "stars": 53431,
                 "topics": [
                   "agents",
                   "application",
@@ -263,10 +272,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-07-17T09:43:05Z",
-                "open_issues": 186,
+                "open_issues": 187,
                 "owner": "tatsu-lab",
                 "repo": "stanford_alpaca",
-                "stars": 30213,
+                "stars": 30210,
                 "topics": [
                   "deep-learning",
                   "instruction-following",
@@ -287,11 +296,11 @@
                 "id": 592489166,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-04-14T15:29:57Z",
-                "open_issues": 357,
+                "last_commit": "2026-12-22T01:02:54Z",
+                "open_issues": 382,
                 "owner": "openai",
                 "repo": "evals",
-                "stars": 19826,
+                "stars": 20054,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -312,7 +321,7 @@
                 "open_issues": 364,
                 "owner": "tloen",
                 "repo": "alpaca-lora",
-                "stars": 18873,
+                "stars": 18858,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -333,7 +342,7 @@
                 "open_issues": 332,
                 "owner": "cocktailpeanut",
                 "repo": "dalai",
-                "stars": 12855,
+                "stars": 12840,
                 "topics": [
                   "ai",
                   "llama",
@@ -358,7 +367,7 @@
                 "open_issues": 5,
                 "owner": "databrickslabs",
                 "repo": "dolly",
-                "stars": 10804,
+                "stars": 10799,
                 "topics": [
                   "chatbot",
                   "databricks",
@@ -380,11 +389,11 @@
                 "id": 760683276,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T17:26:24Z",
-                "open_issues": 348,
+                "last_commit": "2026-12-24T09:51:30Z",
+                "open_issues": 390,
                 "owner": "google-deepmind",
                 "repo": "gemma",
-                "stars": 5893,
+                "stars": 5993,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -427,10 +436,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2025-11-15T17:39:52Z",
-                "open_issues": 30,
+                "open_issues": 32,
                 "owner": "EleutherAI",
                 "repo": "pythia",
-                "stars": 3014,
+                "stars": 3045,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:05:10.329Z"
@@ -466,16 +475,16 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:32:39.284Z",
+    "last_updated": "2027-01-01T22:50:29.733Z",
     "original_repository_info": {
       "archived": false,
-      "description": "Awesome series for Large Language Model(LLM)s",
+      "description": "Curated list of large language models, open weights, frameworks, and LLM engineering resources",
       "homepage": "https://github.com/KennethanCeyer/awesome-llm",
       "id": 595918058,
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-03-17T12:11:49Z",
-      "open_issues": 5,
+      "open_issues": 7,
       "owner": "KennethanCeyer",
       "repo": "awesome-llm",
       "stars": 88,
